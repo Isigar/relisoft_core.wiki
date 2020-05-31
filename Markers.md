@@ -30,6 +30,22 @@ Params:
 
 > _you can use all option which is in config.lua (see wiki page configs), these options are merged and use for your marker so you can rewrite only a few params and left will be used from config_
 
+```lua
+rcore:createDistanceMarker(1, vector3(v.x,v.y,v.z), 50.0, {
+    onEnter = function()
+        rcore:showHelpNotification('Zmackni ~INPUT_CONTEXT~ pro otevreni menu')
+    end,
+    onEnterKey = function(key)
+        if key == rcore:getKeys()['E'] then
+            --TODO: Do something
+        end
+    end,
+    onLeave = function()
+        rcore:showNotification('Why are u leaving?')
+    end
+})
+```
+
 ### removeDistanceMarker
 
 _This method removes distance marker with its ID_
