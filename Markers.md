@@ -37,10 +37,22 @@ _This method removes distance marker with its ID_
 Params:
 - id
 
-> ID of distance marker which you get at creating distance marker__
+> _ID of distance marker which you get at creating distance marker_
 
 ```lua
 rcore:removeDistanceMarker(markerId)
+```
+
+### removeDistanceMarkerByPos
+_This method removes distance marker with its position_
+
+Params:
+- pos
+
+> _Coords in vector3, if some marker is found at same coords it will delete it_
+
+```lua
+rcore:removeDistanceMarkerByPos(vector3(155.0,666.0,44.0))
 ```
 
 ***
