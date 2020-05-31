@@ -71,6 +71,33 @@ Params:
 rcore:removeDistanceMarkerByPos(vector3(155.0,666.0,44.0))
 ```
 
+### updateDistanceMarker
+
+_Method for updating marker position, parameters etc, you can use createDistanceMarker as well, rcore will check if marker exists at same pos and if yes it will automatically use update method._
+
+(id, type, coords, distance, options)
+Params:
+- id
+
+> _id of distance marker_
+- type
+
+> _type of marker same as createDistanceMarker method_
+- distance
+
+> _distance which set from where can be marker visible, initialized_
+- options
+
+> _use options that are in config.lua as MarkerOptions, same as createDistanceMarker_
+
+```lua
+rcore:updatedistanceMarker(markerId, 1, vector3(x,y,z), 50.0, {scale = {
+x = 5.0,
+y = 5.0,
+z = 0.5
+}})
+```
+
 ***
 
 **Example of distance marker**
