@@ -11,26 +11,37 @@ Methods:
 
 ### createDistanceMarker
 
-This method create distance marker, **please be careful this method must be called only once!** Never use this method in while cycle, all markers, distance text etc is called only once.
+This method create distance marker, **please be careful this method must be called only once!** Never use this method in while cycle, all markers, distance text etc is called only once. This method returns ID
 
 Params:
 - type 
 
-Marker type, its integer, full list can be found here https://docs.fivem.net/docs/game-references/markers/
+> _Marker type, its integer, full list can be found here https://docs.fivem.net/docs/game-references/markers/_
 - coords
 
-Vector3 type coordinates
+> _Vector3 type coordinates_
 - distance
 
-Integer that set from which distance marker will be visible and initialized
+> _Integer that set from which distance marker will be visible and initialized_
 - cb
 
-callbacks onEnter, onEnterKey(key), onLeave, this is table of function with specific names, this callbacks are called only once so if player enter marker it call once onEnter, if a player in marker press any keys it called onEnterKey with specific key as a parameter, same at onLeave callback
+> _callbacks onEnter, onEnterKey(key), onLeave, this is table of function with specific names, this callbacks are called only once so if player enter marker it call once onEnter, if a player in marker press any keys it called onEnterKey with specific key as a parameter, same at onLeave callback_
 - options 
 
-you can use all option which is in config.lua (see wiki page configs), these options are merged and use for your marker so you can rewrite only a few params and left will be used from config
+> _you can use all option which is in config.lua (see wiki page configs), these options are merged and use for your marker so you can rewrite only a few params and left will be used from config_
 
+### removeDistanceMarker
 
+_This method removes distance marker with its ID_
+
+Params:
+- id
+
+> ID of distance marker which you get at creating distance marker__
+
+```lua
+rcore:removeDistanceMarker(markerId)
+```
 
 ***
 
